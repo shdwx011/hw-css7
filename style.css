@@ -1,0 +1,103 @@
+.asus{
+    width: 70px;
+    height: 40px;
+    padding-left: 390px;
+    padding-top: 10px;
+    padding-right: 50px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  font-family: "Segoe UI";
+  border-bottom: 1px solid #e5e5e5;
+  background: #fff;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 30px; 
+}
+
+.menu-itms {
+  display: flex;
+  gap: 20px;
+  padding-top:8px;
+}
+
+.menu-itms a, .header-right a {
+  text-decoration: none;
+  color: #333;
+  font-size: 13px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.support{
+    padding-left:50px;
+}
+
+.search{
+    padding-left:15px;
+}
+
+*{
+    font-family: 'Segoe UI';
+}
+
+.ai:hover{
+    color:dodgerblue;
+    position: relative;
+    bottom:5px;
+}
+
+.mobile:hover{
+    color:dodgerblue;
+    position: relative;
+    bottom:5px;
+}
+
+.laptops:hover{
+    color:dodgerblue;
+    position: relative;
+    bottom:5px;
+}
+
+.displays:hover{
+    color:dodgerblue;
+    position: relative;
+    bottom:5px;
+}
+
+.components:hover{
+    color:dodgerblue;
+    position: relative;
+    bottom:5px;
+}
+
+.servers:hover{
+    color:dodgerblue;
+    position: relative;
+    bottom:5px;
+}
+
+.accessories:hover{
+    color:dodgerblue;
+    position: relative;
+    bottom:5px;
+}
+
+.support:hover{
+    color:dodgerblue;
+}
+
+.search:hover{
+    color:dodgerblue;
+}
+
+.user:hover{
+    color:dodgerblue;
+}
